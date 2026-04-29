@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — Zen Script Hub Bot</title>
+    <style>
+        :root {
+            --bg: #0d0d0d;
+            --surface: #1a1a1a;
+            --text: #e0e0e0;
+            --heading: #ffffff;
+            --accent: #5865F2;
+            --border: #2a2a2a;
+            --muted: #888;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+        }
+        .container {
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 60px 24px 80px;
+        }
+        h1 {
+            font-size: 2.4rem;
+            color: var(--heading);
+            margin-bottom: 8px;
+            letter-spacing: -0.5px;
+        }
+        h2 {
+            font-size: 1.4rem;
+            color: var(--heading);
+            margin: 40px 0 12px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid var(--border);
+        }
+        h3 {
+            font-size: 1.1rem;
+            color: var(--heading);
+            margin: 24px 0 8px;
+        }
+        p { margin-bottom: 14px; }
+        ul { margin: 0 0 14px 20px; }
+        li { margin-bottom: 6px; }
+        .last-updated {
+            color: var(--muted);
+            font-size: 0.9rem;
+            margin-bottom: 32px;
+        }
+        .highlight {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 20px 24px;
+            margin: 20px 0;
+        }
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        footer {
+            margin-top: 60px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Privacy Policy</h1>
+        <p class="last-updated">Last updated: April 29, 2026</p>
+
+        <p>This Privacy Policy describes how the <strong>Zen Script Hub Bot</strong> ("the Bot," "we," "our," or "us") collects, uses, stores, and protects your information when you interact with the Bot on Discord.</p>
+
+        <div class="highlight">
+            <strong>TL;DR:</strong> We only collect what's needed for the Bot to function — your Discord user ID, messages you send to the Bot, and scripts you upload. We don't sell your data, we don't share it with third parties (except as required for core functionality), and we take reasonable steps to protect it.
+        </div>
+
+        <h2>1. Information We Collect</h2>
+
+        <h3>1.1 Automatically Collected Information</h3>
+        <p>When you interact with the Bot, we automatically receive and store:</p>
+        <ul>
+            <li><strong>Discord User ID</strong> — Your unique Discord identifier, used to associate you with your scripts, purchases, premium status, and access permissions.</li>
+            <li><strong>Discord Server (Guild) ID</strong> — The ID of any server where you use the Bot's commands.</li>
+            <li><strong>Channel ID</strong> — The ID of the channel where a command is issued.</li>
+            <li><strong>Command Usage Data</strong> — Which commands you use and when (e.g., search queries, download requests).</li>
+            <li><strong>Timestamps</strong> — When you interact with the Bot.</li>
+        </ul>
+
+        <h3>1.2 Information You Provide</h3>
+        <ul>
+            <li><strong>Script Content</strong> — When you upload or sell a script through the Bot, the full script content is stored in our database.</li>
+            <li><strong>Search Queries</strong> — The keywords and game selections you use when searching for scripts.</li>
+            <li><strong>Payment Information</strong> — If you purchase premium access or Auto Tune features, we collect payment confirmations. <strong>We do not store your full payment details</strong> (credit card numbers, etc.); payments are processed through third-party platforms (LootLabs, SellPass, etc.).</li>
+            <li><strong>Direct Messages</strong> — Messages you send to the Bot via DM (e.g., for script selling, support, or verification).</li>
+        </ul>
+
+        <h3>1.3 AI Analysis Data</h3>
+        <p>Scripts uploaded to the Bot may be analyzed by an AI system (Google Gemini / Groq) to generate quality ratings, detect game compatibility, and identify features. The script content is sent to the AI provider's API for processing. Please refer to <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a> and <a href="https://groq.com/privacy-policy/" target="_blank">Groq's Privacy Policy</a> for how they handle data.</p>
+
+        <h2>2. How We Use Your Information</h2>
+        <ul>
+            <li><strong>Bot Functionality</strong> — To deliver scripts, process searches, manage premium access, and operate the marketplace.</li>
+            <li><strong>Access Control</strong> — To verify premium subscriptions, Auto Tune access, and authorized user roles.</li>
+            <li><strong>Script Attribution</strong> — To credit script authors and manage the marketplace selling system.</li>
+            <li><strong>Logging &amp; Moderation</strong> — To maintain access logs for security, prevent abuse, and enforce our Terms of Service.</li>
+            <li><strong>Improvement</strong> — To understand usage patterns and improve the Bot's features.</li>
+            <li><strong>AI Rating</strong> — To automatically analyze and rate script quality for the community.</li>
+        </ul>
+
+        <h2>3. Data Storage &amp; Retention</h2>
+        <ul>
+            <li>Scripts are stored in a local SQLite database (<code>scripts.db</code>) and as text files in the <code>stored_scripts/</code> directory.</li>
+            <li>User access data, premium status, and API keys are stored in JSON configuration files.</li>
+            <li>We retain your data for as long as you use the Bot. If you would like your data deleted, please contact us (see Section 7).</li>
+            <li>Script content remains stored even if the original uploader leaves the server, as scripts become part of the shared library.</li>
+        </ul>
+
+        <h2>4. Data Sharing &amp; Third Parties</h2>
+        <p>We do <strong>not</strong> sell, trade, or rent your personal information. We may share data in the following limited circumstances:</p>
+        <ul>
+            <li><strong>AI Providers</strong> — Script content is sent to Google Gemini and/or Groq APIs for automated analysis and rating.</li>
+            <li><strong>Payment Processors</strong> — LootLabs and SellPass receive necessary data to process your payments and verify completions.</li>
+            <li><strong>Discord Webhooks</strong> — Search results and log data may be transmitted through Discord webhooks for Bot functionality.</li>
+            <li><strong>Legal Compliance</strong> — If required by law or to protect our rights, we may disclose information to authorities.</li>
+        </ul>
+
+        <h2>5. Data Security</h2>
+        <p>We implement reasonable security measures to protect your data, including:</p>
+        <ul>
+            <li>API keys and tokens are stored in environment variables and <code>.env</code> files (not hardcoded in public repositories).</li>
+            <li>Access to the Bot's backend is restricted to authorized administrators.</li>
+            <li>Database files are stored on secured hosting infrastructure.</li>
+        </ul>
+        <p>However, no method of electronic storage is 100% secure. We cannot guarantee absolute security of your data.</p>
+
+        <h2>6. Children's Privacy</h2>
+        <p>The Bot is not intended for use by individuals under the age of 13 (or the applicable digital consent age in your jurisdiction). We do not knowingly collect data from children. If you believe a child has provided us with personal data, please contact us and we will delete it.</p>
+
+        <h2>7. Your Rights &amp; Contact</h2>
+        <p>You have the right to:</p>
+        <ul>
+            <li>Request access to the personal data we hold about you.</li>
+            <li>Request deletion of your personal data (subject to legitimate business needs and legal obligations).</li>
+            <li>Withdraw consent for data processing where consent is the legal basis.</li>
+        </ul>
+        <p>To exercise these rights or ask questions about this Privacy Policy, contact us through:</p>
+        <ul>
+            <li><strong>Discord:</strong> Join our support server or DM an administrator.</li>
+            <li><strong>Bot Commands:</strong> Use the appropriate support commands within the Bot.</li>
+        </ul>
+
+        <h2>8. Changes to This Policy</h2>
+        <p>We may update this Privacy Policy from time to time. We will notify users of significant changes through the Bot or our Discord server. Continued use of the Bot after changes constitutes acceptance of the updated policy.</p>
+
+        <footer>
+            <p>&copy; 2026 Zen Script Hub Bot. All rights reserved.</p>
+            <p>This Bot is not affiliated with, endorsed by, or connected to Discord Inc., Cronus, Zen, or any game publishers mentioned.</p>
+        </footer>
+    </div>
+</body>
+</html>
